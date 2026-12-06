@@ -1,0 +1,36 @@
+// 페이지에 들어가는 내용은 모두 이 파일에서 고치면 됩니다.
+
+export const profile = {
+  name: "손두경",
+  nameEn: "Son Dookyung",
+  tagline: "몸을 고치고, 길을 달리고, 낯선 곳으로 떠납니다.",
+  intro:
+    "양방향 척추내시경 수술(UBE)로 환자를 만나는 의사이자, Sub-3를 꿈꾸며 매일 달리는 러너입니다. 쉬는 날엔 일본의 작은 골목과 맛집을 찾아다닙니다.",
+};
+
+export const identities = [
+  {
+    emoji: "🩺",
+    label: "Spine Surgeon",
+    title: "양방향 척추내시경 수술",
+    body: "작은 절개로 큰 회복을. 양방향 척추내시경 수술(UBE)로 환자들이 다시 일상으로 돌아가도록 돕습니다.",
+    highlight: "Biportal Endoscopic Spine Surgery",
+    accent: "from-sky-500 to-indigo-500",
+  },
+  {
+    emoji: "🏃",
+    label: "Runner",
+    title: "Sub-3을 꿈꾸는 열정 러너",
+    body: "풀코스 마라톤 3시간 벽을 향해 달리고 있습니다. 새벽 러닝과 꾸준한 훈련이 일상의 리듬입니다.",
+    highlight: "🏅 PB 3:06:36 · 2026.12.06 부산브릿지마라톤 풀코스 · Sub-3까지 6분 37초",
+    accent: "from-orange-500 to-rose-500",
+  },
+  {
+    emoji: "🗾",
+    label: "Japan Traveler",
+    title: "아마추어 일본 여행 전문가",
+    body: "유명 관광지보다 현지인의 골목을 좋아합니다. 다음 여행지와 맛집 리스트는 늘 업데이트 중입니다.",
+    highlight: "다음 여행지 고민 중",
+    accent: "from-emerald-500 to-teal-500",
+  },
+];
