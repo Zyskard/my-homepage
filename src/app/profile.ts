@@ -34,5 +34,9 @@ export const identities = [
     highlight:
       "✈️ 다음 여행지: 야마구치 유다온천 ♨️ · 흰 여우 전설이 깃든 온천 마을 · 족욕 산책과 시인 나카하라 주야의 고향",
     accent: "from-emerald-500 to-teal-500",
+    link: {
+      href: "https://my.flightradar24.com/Zyskatd",
+      label: "내 비행 기록 보기",
+    },
   },
 ];

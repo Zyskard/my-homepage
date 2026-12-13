@@ -1,5 +1,6 @@
 import Image from "next/image";
 import profilePhoto from "../../public/profile.png";
+import { PopupLink } from "./popup-link";
 import { identities, profile } from "./profile";
 
 export default function Home() {
@@ -75,6 +76,21 @@ export default function Home() {
                   <li key={line} className="text-pretty">{line}</li>
                 ))}
               </ul>
+              {item.link && (
+                <>
+                  <p className="mt-4 text-sm font-semibold text-emerald-600 group-hover:underline dark:text-emerald-400">
+                    {item.link.label} ↗
+                  </p>
+                  {/* 카드 전체를 덮는 투명 링크: 카드 어디를 눌러도 팝업이 열림 */}
+                  <PopupLink
+                    href={item.link.href}
+                    label={`${item.link.label} (새 창)`}
+                    className="absolute inset-0 z-10 rounded-3xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-500"
+                  >
+                    <span className="sr-only">{item.link.label}</span>
+                  </PopupLink>
+                </>
+              )}
             </article>
           ))}
         </div>
