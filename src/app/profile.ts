@@ -37,6 +37,7 @@ export const identities = [
     link: {
       href: "https://my.flightradar24.com/Zyskatd",
       label: "내 비행 기록 보기",
+      source: "Flightradar24",
     },
   },
 ];

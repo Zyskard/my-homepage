@@ -78,8 +78,14 @@ export default function Home() {
               </ul>
               {item.link && (
                 <>
-                  <p className="mt-4 text-sm font-semibold text-emerald-600 group-hover:underline dark:text-emerald-400">
-                    {item.link.label} ↗
+                  <p className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
+                    <span className="font-semibold text-emerald-600 group-hover:underline dark:text-emerald-400">
+                      {item.link.label} ↗
+                    </span>
+                    <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-xs text-emerald-700 ring-1 ring-emerald-200 dark:bg-emerald-950 dark:text-emerald-300 dark:ring-emerald-800">
+                      <span className="italic opacity-70">feat.</span>{" "}
+                      <span className="font-semibold">{item.link.source}</span>
+                    </span>
                   </p>
                   {/* 카드 전체를 덮는 투명 링크: 카드 어디를 눌러도 팝업이 열림 */}
                   <PopupLink
