@@ -1,3 +1,5 @@
+import Image from "next/image";
+import profilePhoto from "../../public/profile.png";
 import { identities, profile } from "./profile";
 
 export default function Home() {
@@ -5,14 +7,27 @@ export default function Home() {
     <main className="flex-1 break-keep">
       {/* Hero */}
       <section className="mx-auto flex max-w-5xl flex-col items-center px-6 pt-24 pb-16 text-center sm:pt-32">
-        <div className="mb-8 flex h-28 w-28 items-center justify-center rounded-full bg-gradient-to-br from-sky-400 via-orange-400 to-emerald-400 text-4xl font-bold text-white shadow-lg">
-          {profile.name.slice(1)}
+        <div className="mb-8 rounded-full bg-gradient-to-br from-sky-400 via-orange-400 to-emerald-400 p-1 shadow-lg">
+          <Image
+            src={profilePhoto}
+            alt={`${profile.name} 프로필 사진`}
+            width={160}
+            height={160}
+            preload
+            placeholder="blur"
+            className="h-36 w-36 rounded-full border-4 border-white object-cover sm:h-40 sm:w-40 dark:border-neutral-900"
+          />
         </div>
         <p className="mb-3 text-sm font-medium tracking-[0.2em] text-neutral-500 uppercase">
           {profile.nameEn}
         </p>
-        <h1 className="text-5xl font-bold tracking-tight sm:text-6xl">
-          {profile.name}
+        <h1>
+          <span className="text-5xl font-bold tracking-tight sm:text-6xl">
+            {profile.name}
+          </span>
+          <span className="mt-2 block text-lg font-medium text-neutral-500 sm:text-xl dark:text-neutral-400">
+            {profile.role}
+          </span>
         </h1>
         <p className="mt-6 text-xl text-neutral-700 sm:text-2xl dark:text-neutral-300">
           {profile.tagline}
@@ -57,7 +72,7 @@ export default function Home() {
               </p>
               <ul className="mt-6 space-y-1 border-t border-neutral-100 pt-4 text-sm font-medium text-neutral-500 dark:border-neutral-800">
                 {item.highlight.split(" · ").map((line) => (
-                  <li key={line}>{line}</li>
+                  <li key={line} className="text-pretty">{line}</li>
                 ))}
               </ul>
             </article>

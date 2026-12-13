@@ -3,9 +3,10 @@
 export const profile = {
   name: "손두경",
   nameEn: "Son Dookyung",
+  role: "신경외과 전문의",
   tagline: "몸을 고치고, 길을 달리고, 낯선 곳으로 떠납니다.",
   intro:
-    "양방향 척추내시경 수술(UBE)로 환자를 만나는 의사이자, Sub-3를 꿈꾸며 매일 달리는 러너입니다. 쉬는 날엔 일본의 작은 골목과 맛집을 찾아다닙니다.",
+    "양방향 척추내시경 수술(UBE)로 환자를 만나는 의사이자, Sub-3를 꿈꾸며 매일 달리는 러너입니다. 쉬는 날엔 일본의 작은 골목과 맛집을 찾아다닙니다. 집에서는 사랑하는 아내와 함께 개구쟁이 초등학생 두 아들을 키우고 있습니다.",
 };
 
 export const identities = [
@@ -30,7 +31,8 @@ export const identities = [
     label: "Japan Traveler",
     title: "아마추어 일본 여행 전문가",
     body: "유명 관광지보다 현지인의 골목을 좋아합니다. 다음 여행지와 맛집 리스트는 늘 업데이트 중입니다.",
-    highlight: "다음 여행지 고민 중",
+    highlight:
+      "✈️ 다음 여행지: 야마구치 유다온천 ♨️ · 흰 여우 전설이 깃든 온천 마을 · 족욕 산책과 시인 나카하라 주야의 고향",
     accent: "from-emerald-500 to-teal-500",
   },
 ];
