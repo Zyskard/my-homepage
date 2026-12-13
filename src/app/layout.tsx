@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "손두경 | Heal · Run · Travel",
-  description: "손두경 · 양방향 척추내시경 수술 · Sub-3을 꿈꾸는 러너 · 아마추어 일본 여행 전문가",
+  description: "손두경 · 양방향 척추내시경 수술 · Sub-3을 꿈꾸는 러너 · 아마추어 여행 전문가",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
