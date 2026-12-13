@@ -71,6 +71,33 @@ export default function Home() {
               <p className="mt-4 leading-relaxed text-pretty text-neutral-600 dark:text-neutral-400">
                 {item.body}
               </p>
+              {item.records && (
+                <div className="mt-6 border-t border-neutral-100 pt-4 dark:border-neutral-800">
+                  <p className="mb-3 text-xs font-semibold tracking-wide text-neutral-400 uppercase">
+                    🏅 Personal Best
+                  </p>
+                  <dl className="space-y-2.5">
+                    {item.records.map((record) => (
+                      <div
+                        key={record.distance}
+                        className="grid grid-cols-[3.25rem_1fr] items-baseline gap-x-3"
+                      >
+                        <dt className="text-xs font-semibold text-orange-600 dark:text-orange-400">
+                          {record.distance}
+                        </dt>
+                        <dd>
+                          <span className="text-base font-bold tabular-nums">
+                            {record.time}
+                          </span>
+                          <span className="mt-0.5 block text-xs text-neutral-500">
+                            {record.race}
+                          </span>
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+              )}
               <ul className="mt-6 space-y-1 border-t border-neutral-100 pt-4 text-sm font-medium text-neutral-500 dark:border-neutral-800">
                 {item.highlight.split(" · ").map((line) => (
                   <li key={line} className="text-pretty">{line}</li>

@@ -23,7 +23,13 @@ export const identities = [
     label: "Runner",
     title: "Sub-3을 꿈꾸는 열정 러너",
     body: "풀코스 마라톤 3시간 벽을 향해 달리고 있습니다. 새벽 러닝과 꾸준한 훈련이 일상의 리듬입니다.",
-    highlight: "🏅 PB 3:06:36 · 2026.12.06 부산브릿지마라톤 풀코스 · Sub-3까지 6분 37초",
+    // 개인 최고 기록(PB): 기록을 경신하면 여기만 고치면 됩니다.
+    records: [
+      { distance: "10km", time: "39:51", race: "2025 성우하이텍 환경마라톤" },
+      { distance: "Half", time: "1:25:20", race: "2025 시즌오프마라톤" },
+      { distance: "Full", time: "3:06:36", race: "2026 부산브릿지마라톤" },
+    ],
+    highlight: "🎯 Sub-3까지 6분 37초",
     accent: "from-orange-500 to-rose-500",
   },
   {
