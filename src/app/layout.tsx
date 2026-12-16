@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 const title = "손두경 | Heal · Run · Travel";
-const description = "손두경 · 양방향 척추내시경 수술 · Sub-3을 꿈꾸는 러너 · 아마추어 여행 전문가";
+const description = "손두경 · 양방향 척추내시경 수술 · Sub-3을 꿈꾸는 러너 · 아마추어 여행 전문가 · 부동산 투자법인 대표";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ddokbaro.co.kr"),

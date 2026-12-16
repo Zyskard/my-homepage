@@ -9,7 +9,7 @@ export const alt = `${profile.name} · ${profile.role}`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-const accents = ["#6366f1", "#f43f5e", "#14b8a6"];
+const accents = ["#6366f1", "#f43f5e", "#14b8a6", "#f59e0b"];
 
 async function loadPhoto() {
   "use cache";
@@ -63,14 +63,14 @@ export default async function Image() {
             <span style={{ fontSize: 34, color: "#525252" }}>{profile.role}</span>
           </div>
           <div style={{ fontSize: 30, marginTop: 20, color: "#404040", wordBreak: "keep-all" }}>{profile.tagline}</div>
-          <div style={{ display: "flex", gap: 14, marginTop: 40 }}>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 40 }}>
             {identities.map((item, i) => (
               <div
                 key={item.label}
                 style={{
-                  fontSize: 24,
+                  fontSize: 22,
                   fontWeight: 700,
-                  padding: "8px 22px",
+                  padding: "6px 18px",
                   borderRadius: 9999,
                   color: "white",
                   background: accents[i % accents.length],
