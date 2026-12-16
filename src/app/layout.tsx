@@ -12,9 +12,24 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const title = "손두경 | Heal · Run · Travel";
+const description = "손두경 · 양방향 척추내시경 수술 · Sub-3을 꿈꾸는 러너 · 아마추어 여행 전문가";
+
 export const metadata: Metadata = {
-  title: "손두경 | Heal · Run · Travel",
-  description: "손두경 · 양방향 척추내시경 수술 · Sub-3을 꿈꾸는 러너 · 아마추어 여행 전문가",
+  metadataBase: new URL("https://ddokbaro.co.kr"),
+  title,
+  description,
+  alternates: { canonical: "/" },
+  // 링크 공유 미리보기 (이미지는 opengraph-image.tsx에서 만듦)
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "손두경",
+    locale: "ko_KR",
+    title,
+    description,
+  },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
