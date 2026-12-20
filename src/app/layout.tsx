@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const title = "손두경 | Heal · Run · Travel";
+const title = "손두경 ☀️ Always Sunshine · 언제나 맑음";
 const description = "손두경 · 양방향 척추내시경 수술 · Sub-3을 꿈꾸는 러너 · 아마추어 여행 전문가 · 부동산 투자법인 대표";
 
 export const metadata: Metadata = {

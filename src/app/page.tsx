@@ -30,9 +30,6 @@ export default function Home() {
             {profile.role}
           </span>
         </h1>
-        <p className="mt-6 text-xl text-neutral-700 sm:text-2xl dark:text-neutral-300">
-          {profile.tagline}
-        </p>
         <div className="mt-8 flex flex-wrap justify-center gap-2">
           {identities.map((item) => (
             <span
@@ -178,7 +175,7 @@ export default function Home() {
       </section>
 
       <footer className="border-t border-neutral-200 py-10 text-center text-sm text-neutral-500 dark:border-neutral-800">
-        © {profile.name} · Heal · Run · Travel
+        © {profile.name} · ☀️ Always Sunshine · 언제나 맑음
       </footer>
     </main>
   );

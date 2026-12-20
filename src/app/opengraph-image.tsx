@@ -21,7 +21,7 @@ export default async function Image() {
   const photoSrc = await loadPhoto();
 
   const bold = [profile.name, profile.nameEn.toUpperCase(), ...identities.map((i) => i.label)].join("");
-  const regular = [profile.role, profile.tagline, "ddokbaro.co.kr"].join("");
+  const regular = [profile.role, "ddokbaro.co.kr"].join("");
 
   return new ImageResponse(
     (
@@ -62,7 +62,6 @@ export default async function Image() {
             <span style={{ fontSize: 88, fontWeight: 700 }}>{profile.name}</span>
             <span style={{ fontSize: 34, color: "#525252" }}>{profile.role}</span>
           </div>
-          <div style={{ fontSize: 30, marginTop: 20, color: "#404040", wordBreak: "keep-all" }}>{profile.tagline}</div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 40 }}>
             {identities.map((item, i) => (
               <div

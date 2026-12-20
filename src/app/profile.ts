@@ -8,7 +8,6 @@ export const profile = {
   name: "손두경",
   nameEn: "Son Dookyung",
   role: "신경외과 전문의",
-  tagline: "몸을 고치고, 길을 달리고, 낯선 곳으로 떠납니다.",
 };
 
 export const identities = [
